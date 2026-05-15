@@ -1,0 +1,16 @@
+{
+  "accounts": [
+    { "id": "akun1", "active": true },
+    { "id": "akun2", "active": true },
+    { "id": "akun3", "active": true }
+  ],
+  "settings": {
+    "concurrency": 3,
+    "headless": false,
+    "delayMin": 2000,
+    "delayMax": 8000,
+    "limitProductsPerSession": 50,
+    "targetUrl": "https://www.facebook.com/marketplace/you/selling",
+    "imagePath": "./images"
+  }
+}

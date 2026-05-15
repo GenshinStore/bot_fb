@@ -1,0 +1,15 @@
+{
+  "name": "fb-market-automator",
+  "version": "1.0.0",
+  "description": "FB Marketplace Listing Updater",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "pm2": "pm2 start ecosystem.config.js"
+  },
+  "dependencies": {
+    "playwright": "^1.43.0",
+    "winston": "^3.13.0"
+  }
+}
